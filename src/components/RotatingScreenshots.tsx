@@ -23,11 +23,13 @@ export default function RotatingScreenshots({ images, interval = 3000 }: Props) 
 
   return (
     <div className="rotating-wrap">
-      <img
-        src={images[current]}
-        alt="PitchMind AI screenshot"
-        className={`rotating-img ${visible ? 'visible' : 'hidden'}`}
-      />
+      <div className={`rotating-img-container ${visible ? 'visible' : 'hidden'}`}>
+        <img
+          src={images[current]}
+          alt="PitchMind AI screenshot"
+          className="rotating-img"
+        />
+      </div>
       {images.length > 1 && (
         <div className="rotating-dots">
           {images.map((_, i) => (

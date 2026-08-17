@@ -515,7 +515,11 @@ body {
 
 /* ── Features (stacked) ── */
 .features-stacked {
-  padding: 6rem 1.5rem 2rem;
+  padding: 6rem 1.5rem 0;
+}
+
+.features-stacked .section-header {
+  margin-bottom: 5rem;
 }
 
 .features {
@@ -644,7 +648,7 @@ body {
 
 /* ── Demo ── */
 .demo {
-  padding: 6rem 1.5rem;
+  padding: 0 1.5rem 6rem;
 }
 
 .demo-wrap {
@@ -1089,7 +1093,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2.5rem;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
 }
 
 .feature-section-text {
@@ -1120,17 +1125,29 @@ body {
   position: relative;
 }
 
-.rotating-img {
+.rotating-img-container {
   width: 100%;
+  height: 520px;
   border-radius: 14px;
   border: 1px solid var(--border-primary);
   box-shadow: 0 24px 64px rgba(0,0,0,0.55), 0 0 0 1px rgba(129,140,248,0.07);
-  display: block;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: opacity 0.35s ease;
 }
 
-.rotating-img.visible  { opacity: 1; }
-.rotating-img.hidden   { opacity: 0; }
+.rotating-img-container.visible { opacity: 1; }
+.rotating-img-container.hidden  { opacity: 0; }
+
+.rotating-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
 
 .rotating-dots {
   display: flex;

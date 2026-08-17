@@ -5,7 +5,7 @@ const SECTIONS = [
     eyebrow: "The scout's eye",
     title: 'Deeper than data.',
     desc: "We don't trust raw numbers. We define our own metrics, interrogate them and let you override them. We build implicit intelligence no data provider can give you — big game players, consistency, discipline, professionalism. The traits a trusted scout would whisper to you.",
-    images: ['/screenshots/image1.png', '/screenshots/image2.png'],
+    images: ['/screenshots/image1.png', '/screenshots/image2.png', '/screenshots/implicit intelligence 1.png', '/screenshots/implicit intelligence 2.png'],
   },
   {
     eyebrow: 'Your club, your context',
