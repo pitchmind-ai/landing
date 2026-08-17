@@ -1,4 +1,4 @@
-import AppMockup from './AppMockup'
+import PromptAnimation from './PromptAnimation'
 import { MAILTO_HREF } from '../constants'
 
 export default function Hero() {
@@ -17,7 +17,7 @@ export default function Hero() {
       </h1>
 
       <p className="hero-sub">
-        Ask anything about any player. Get scouting reports, comparisons, and talent discovery — all in natural language.
+        AI-native football intelligence. The layer between data and decisions.
       </p>
 
       <div className="hero-ctas">
@@ -25,7 +25,7 @@ export default function Hero() {
         <a href="#demo" className="btn-ghost">See how it works ↓</a>
       </div>
 
-      <AppMockup />
+      <PromptAnimation />
     </section>
   )
 }

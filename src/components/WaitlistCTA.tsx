@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Logo from './Logo'
+import SeoAccordion from './SeoAccordion'
 import { CONTACT_EMAIL, MAILTO_HREF } from '../constants'
 
 export default function WaitlistCTA() {
@@ -19,11 +20,11 @@ export default function WaitlistCTA() {
         <div className="cta-glow" />
         <div className="section-eyebrow" style={{ position: 'relative' }}>Early access</div>
         <h2 className="cta-title">
-          Ready to scout<br />
-          <span className="cta-title-accent">like AI does?</span>
+          The future of football scouting<br />
+          <span className="cta-title-accent">belongs to the intelligent.</span>
         </h2>
         <p className="cta-sub">
-          Join the waitlist and be among the first to experience AI-native football intelligence. Early access slots are limited.
+          The future of football scouting won't belong to the clubs with the most data. It will belong to the clubs with the best intelligence. Join the waitlist and be among the first to experience it. Early access slots are limited.
         </p>
 
         <form className="cta-form" onSubmit={handleSubmit}>
@@ -40,6 +41,8 @@ export default function WaitlistCTA() {
         </form>
         <p className="cta-note">No spam. You'll hear from us when early access opens.</p>
       </section>
+
+      <SeoAccordion />
 
       <div className="footer-divider" />
 
