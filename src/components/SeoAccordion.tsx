@@ -47,7 +47,7 @@ The platform allows clubs to create highly specific player profiles — left-foo
     title: 'Why Traditional Scouting Is No Longer Enough',
     body: `Football has become too competitive for clubs to rely purely on manual scouting methods. No human scouting department can fully monitor every region consistently. AI-driven systems help reduce bias by analyzing objective performance indicators alongside contextual data.
 
-PitchMind AI centralizes match data, event data, physical metrics, injury records, tactical profiles, video analysis, contract situations, and performance trends into one integrated platform — saving enormous time and reducing information fragmentation.`,
+PitchMind AI brings match statistics, player profiles, contract information, market values, and performance trends into one scouting workspace — helping scouts compare evidence and continue their analysis in context.`,
   },
 ]
 
