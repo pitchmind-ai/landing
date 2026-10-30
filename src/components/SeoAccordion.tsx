@@ -9,13 +9,13 @@ The platform acts as a decision-support system. It helps scouts save time, disco
   },
   {
     title: 'AI Football Scouting Beyond Statistics',
-    body: `Many platforms rely heavily on basic statistics and match ratings. But football is more complex than goals and assists. PitchMind AI focuses on deeper contextual interpretation. The system evaluates progressive actions, role-specific contribution, press resistance, off-ball movement, spatial occupation, defensive transitions, ball progression, and tactical discipline.
+    body: `Football is more complex than goals and assists. PitchMind AI puts player and campaign statistics in context through recent form, league-adjusted ratings, and comparisons with players in the same position.
 
-This creates a more sophisticated understanding of player impact. A winger playing in a defensive low-block team may produce fewer attacking statistics while still being an excellent tactical fit for another club. Context matters.`,
+A player's numbers mean more when you can see the competition, season, and sample behind them. Scouts can compare that evidence with their own observations and continue the analysis in conversation.`,
   },
   {
     title: 'Discovering Undervalued Talent',
-    body: `One of the biggest opportunities in football recruitment is identifying players before their market value explodes. Elite clubs spend enormous amounts of money because they often enter the market too late. PitchMind AI scouting helps clubs identify emerging talent earlier by continuously monitoring lower divisions, youth leagues, reserve competitions, emerging football nations, and under-scouted markets.
+    body: `One of the biggest opportunities in football recruitment is identifying players before their market value rises. PitchMind AI helps scouts explore less familiar competitions in its available data, comparing recent form, league-adjusted ratings, and market values with a club's recruitment brief.
 
 This creates opportunities for clubs with smaller budgets to compete more intelligently. Finding the next breakout player before everyone else can completely change a club's sporting and financial future.`,
   },
@@ -39,9 +39,9 @@ PitchMind AI represents this evolution. The platform bridges the gap between tra
   },
   {
     title: 'How PitchMind AI Works',
-    body: `PitchMind AI scouting operates as a contextual football intelligence engine. The system evaluates club reputation, budget range, transfer spending history, wage structure, competition level, tactical system, squad composition, and league strength to suggest realistic transfer targets.
+    body: `PitchMind AI connects player and campaign statistics with the context a club provides: recruitment budget, preferred age range, squad, saved searches, and squad-plan briefs. Scouts can use that context to focus a search and compare the available evidence.
 
-The platform allows clubs to create highly specific player profiles — left-footed inverted winger, high-pressing forward, ball-playing center back, aggressive dueling midfielder. The AI engine analyzes similarities, role compatibility, and tactical behavior patterns across thousands of players, creating highly personalized scouting outputs.`,
+Ask for a player profile in plain language, explore statistical similarities, or assess candidates against a saved brief. The workspace brings recent form, league-adjusted ratings, market values, and player comparisons together to support the next scouting decision.`,
   },
   {
     title: 'Why Traditional Scouting Is No Longer Enough',
