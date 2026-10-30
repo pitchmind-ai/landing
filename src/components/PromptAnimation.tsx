@@ -16,7 +16,7 @@ const PAUSE_AFTER_ERASE = 400
 export default function PromptAnimation() {
   const [displayText, setDisplayText] = useState('')
   const [promptIndex, setPromptIndex] = useState(0)
-  const [phase, setPhase] = useState<'typing' | 'pausing' | 'erasing' | 'waiting'>('typing')
+  const [phase, setPhase] = useState<'typing' | 'erasing'>('typing')
 
   useEffect(() => {
     const current = PROMPTS[promptIndex]
