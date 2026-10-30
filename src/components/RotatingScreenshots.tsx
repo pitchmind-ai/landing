@@ -1,42 +1,46 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 
 interface Props {
   images: string[]
-  interval?: number
+  label: string
 }
 
-export default function RotatingScreenshots({ images, interval = 3000 }: Props) {
+export default function RotatingScreenshots({ images, label }: Props) {
   const [current, setCurrent] = useState(0)
-  const [visible, setVisible] = useState(true)
-
-  useEffect(() => {
-    if (images.length <= 1) return
-    const t = setInterval(() => {
-      setVisible(false)
-      setTimeout(() => {
-        setCurrent(i => (i + 1) % images.length)
-        setVisible(true)
-      }, 350)
-    }, interval)
-    return () => clearInterval(t)
-  }, [images.length, interval])
+  if (images.length === 0) return null
+  const selected = current % images.length
 
   return (
-    <div className="rotating-wrap">
-      <div className={`rotating-img-container ${visible ? 'visible' : 'hidden'}`}>
+    <section className="rotating-wrap" aria-label={`${label} screenshots`}>
+      <div className="rotating-img-container">
         <img
-          src={images[current]}
-          alt="PitchMind AI screenshot"
+          src={images[selected]}
+          alt={`${label}, screenshot ${selected + 1} of ${images.length}`}
           className="rotating-img"
         />
       </div>
       {images.length > 1 && (
-        <div className="rotating-dots">
-          {images.map((_, i) => (
-            <div key={i} className={`rotating-dot ${i === current ? 'active' : ''}`} />
-          ))}
+        <div className="rotating-controls">
+          <button type="button" onClick={() => setCurrent((selected - 1 + images.length) % images.length)}>
+            Previous
+          </button>
+          <div className="rotating-dots" role="group" aria-label="Choose screenshot">
+            {images.map((_, index) => (
+              <button
+                key={index}
+                type="button"
+                className={`rotating-dot ${index === selected ? 'active' : ''}`}
+                aria-label={`Show screenshot ${index + 1} of ${images.length}`}
+                aria-pressed={index === selected}
+                onClick={() => setCurrent(index)}
+              />
+            ))}
+          </div>
+          <button type="button" onClick={() => setCurrent((selected + 1) % images.length)}>
+            Next
+          </button>
         </div>
       )}
-    </div>
+    </section>
   )
 }

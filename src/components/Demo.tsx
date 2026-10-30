@@ -19,7 +19,7 @@ export default function Demo() {
       </div>
 
       <div className="demo-wrap">
-        <RotatingScreenshots images={DEMO_IMAGES} interval={4000} />
+        <RotatingScreenshots images={DEMO_IMAGES} label="Recruitment workflow" />
       </div>
     </section>
   )

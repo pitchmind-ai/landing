@@ -42,7 +42,7 @@ export default function Features() {
               <h3 className="feature-section-title">{s.title}</h3>
               <p className="feature-section-desc">{s.desc}</p>
             </div>
-            <RotatingScreenshots images={s.images} />
+            <RotatingScreenshots images={s.images} label={s.title} />
           </div>
         </div>
       ))}

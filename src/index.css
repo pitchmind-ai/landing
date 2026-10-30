@@ -1127,7 +1127,7 @@ body {
 
 .rotating-img-container {
   width: 100%;
-  height: 520px;
+  aspect-ratio: 16 / 10;
   border-radius: 14px;
   border: 1px solid var(--border-primary);
   box-shadow: 0 24px 64px rgba(0,0,0,0.55), 0 0 0 1px rgba(129,140,248,0.07);
@@ -1136,11 +1136,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: opacity 0.35s ease;
 }
-
-.rotating-img-container.visible { opacity: 1; }
-.rotating-img-container.hidden  { opacity: 0; }
 
 .rotating-img {
   width: 100%;
@@ -1149,22 +1145,53 @@ body {
   display: block;
 }
 
-.rotating-dots {
+.rotating-controls {
   display: flex;
+  align-items: center;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 0.75rem;
   margin-top: 1rem;
 }
 
-.rotating-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--text-faint);
-  transition: background 0.2s;
+.rotating-controls button {
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--border-primary);
+  border-radius: 6px;
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
 }
 
-.rotating-dot.active {
+.rotating-controls button:focus-visible {
+  outline: 2px solid var(--accent-500);
+  outline-offset: 2px;
+}
+
+.rotating-dots {
+  display: flex;
+}
+
+.rotating-controls .rotating-dot {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.rotating-dot::after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: auto;
+  border-radius: 50%;
+  background: var(--text-faint);
+}
+
+.rotating-dot.active::after {
   background: var(--accent-500);
 }
 
