@@ -34,15 +34,15 @@ export default function Features() {
         </p>
       </div>
 
-      {SECTIONS.map((s, i) => (
-        <div key={s.eyebrow} className={`feature-section ${i % 2 === 1 ? 'feature-section--alt' : ''}`}>
+      {SECTIONS.map(section => (
+        <div key={section.eyebrow} className="feature-section">
           <div className="feature-section-inner">
             <div className="feature-section-text">
-              <div className="section-eyebrow">{s.eyebrow}</div>
-              <h3 className="feature-section-title">{s.title}</h3>
-              <p className="feature-section-desc">{s.desc}</p>
+              <div className="section-eyebrow">{section.eyebrow}</div>
+              <h3 className="feature-section-title">{section.title}</h3>
+              <p className="feature-section-desc">{section.desc}</p>
             </div>
-            <RotatingScreenshots images={s.images} label={s.title} />
+            <RotatingScreenshots images={section.images} label={section.title} />
           </div>
         </div>
       ))}
